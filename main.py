@@ -8,7 +8,7 @@ while True:
 
     if q.lower() in ["exit", "quit"]:
         break
-
+#response = client.models.generate_content(model="gemini-1.5-flash", contents=f"Answer the question in 1 or 2 lines only. Question: {q}")
     response = client.models.generate_content(
         model="gemini-1.5-flash",
         contents=f"""
